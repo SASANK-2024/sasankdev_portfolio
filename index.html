@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maramreddy Sasank Reddy | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="intro">
+        <!-- ═══ PROFILE PHOTO: replace assets/profile.jpg with your photo ═══ -->
+        <img class="avatar" src="assets/profile.jpg" alt="Maramreddy Sasank Reddy profile photo" />
+
+        <!-- ═══ PERSONAL INFO: edit name, AKA, location, role below ═══ -->
+        <h1>Hi, I'm Maramreddy Sasank Reddy</h1>
+        <p class="aka">(AKA SasankDev)</p>
+        <p class="meta">📍 Guntur, Andhra Pradesh, India</p>
+        <p class="meta">B.Tech CSE @ KL University · CGPA 8.9</p>
+
+        <!-- ═══ SOCIAL LINKS: edit href values for GitHub, LinkedIn, Gmail ═══ -->
+        <div class="social-row">
+          <a class="social-btn" href="assets/resume.pdf" download>
+            <span>⬇</span>
+            <span>Resume</span>
+          </a>
+          <a class="social-btn icon-btn" href="https://github.com/SASANK-2024" target="_blank" rel="noopener noreferrer" aria-label="GitHub">🐙</a>
+          <a class="social-btn icon-btn" href="https://www.linkedin.com/in/maramreddy-sasank-reddy-5a2647294/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+          <a class="social-btn icon-btn" href="mailto:sasankdev29@gmail.com" aria-label="Gmail">✉</a>
+        </div>
+      </section>
+
+      <section class="skills-section">
+        <h2>skills</h2>
+        <p class="hint">(select the skills)</p>
+
+        <!-- ═══ SKILLS: add or remove skill pills here ═══ -->
+        <!-- HOW TO ADD A SKILL:
+             <span class="skill-pill" data-skill="yourskill">
+               <span class="dot"></span>YourSkill
+             </span>
+        -->
+        <div class="skills-row">
+          <span class="skill-pill" data-skill="all"><span class="dot"></span>All</span>
+          <span class="skill-pill" data-skill="java"><span class="dot"></span>Java</span>
+          <span class="skill-pill" data-skill="javascript"><span class="dot"></span>JavaScript</span>
+          <span class="skill-pill" data-skill="reactjs"><span class="dot"></span>React.js</span>
+          <span class="skill-pill" data-skill="nodejs"><span class="dot"></span>Node.js</span>
+          <span class="skill-pill" data-skill="springboot"><span class="dot"></span>Spring Boot</span>
+          <span class="skill-pill" data-skill="mysql"><span class="dot"></span>MySQL</span>
+          <span class="skill-pill" data-skill="mongodb"><span class="dot"></span>MongoDB</span>
+          <span class="skill-pill" data-skill="aws"><span class="dot"></span>AWS</span>
+          <span class="skill-pill" data-skill="cicd"><span class="dot"></span>CI/CD</span>
+          <span class="skill-pill" data-skill="dsa"><span class="dot"></span>DSA</span>
+          <span class="skill-pill" data-skill="restapi"><span class="dot"></span>REST APIs</span>
+          <span class="skill-pill" data-skill="jwt"><span class="dot"></span>JWT</span>
+        </div>
+      </section>
+
+      <section class="projects-section">
+        <h2>projects</h2>
+
+        <!-- ═══ PROJECTS: add or remove project rows here ═══ -->
+        <!-- HOW TO ADD A PROJECT:
+             <div class="project-row" data-tags="skill1,skill2">
+               <div class="proj-left">
+                 <p class="proj-name">Project Name</p>
+                 <p class="proj-desc">Project description.</p>
+                 <div class="proj-built">
+                   <strong>BUILT WITH:</strong>
+                   <span>Tech1</span><span>Tech2</span>
+                 </div>
+               </div>
+               <div class="proj-logo">🚀</div>
+             </div>
+        -->
+        <div class="projects-list">
+          <div class="project-row" data-tags="java,springboot,javascript,mysql,restapi">
+            <div class="proj-left">
+              <p class="proj-name">Expense Splitter</p>
+              <p class="proj-desc">
+                Group-based expense management system (Splitwise clone). Optimized debt simplification using a greedy graph algorithm to minimize transactions between users.
+              </p>
+              <div class="proj-built">
+                <strong>BUILT WITH:</strong>
+                <span>Java</span><span>Spring Boot</span><span>JavaScript</span><span>MySQL</span><span>REST APIs</span>
+              </div>
+            </div>
+            <div class="proj-logo">💸</div>
+          </div>
+
+          <div class="project-row" data-tags="java,springboot,mysql,javascript">
+            <div class="proj-left">
+              <p class="proj-name">URL Shortener with Analytics</p>
+              <p class="proj-desc">
+                Scalable URL shortener using Base62 encoding with link expiry, caching, and click tracking. Real-time analytics dashboard with daily and weekly insights.
+              </p>
+              <div class="proj-built">
+                <strong>BUILT WITH:</strong>
+                <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>JavaScript</span>
+              </div>
+            </div>
+            <div class="proj-logo">🔗</div>
+          </div>
+
+          <div class="project-row" data-tags="java,springboot,mysql,javascript,jwt,restapi">
+            <div class="proj-left">
+              <p class="proj-name">Employee Management System</p>
+              <p class="proj-desc">
+                Full-stack web app with role-based access control and JWT authentication. Optimized MySQL queries improved response time by 20%.
+              </p>
+              <div class="proj-built">
+                <strong>BUILT WITH:</strong>
+                <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>JWT</span><span>JavaScript</span>
+              </div>
+            </div>
+            <div class="proj-logo">👥</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="education-section">
+        <h2>education</h2>
+
+        <!-- ═══ EDUCATION: edit degree, university, year, CGPA below ═══ -->
+        <div class="edu-row">
+          <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+          <p class="edu-meta">KL University, Guntur, Andhra Pradesh</p>
+          <p class="edu-meta">2023 - 2027 | CGPA: 8.9 / 10</p>
+        </div>
+      </section>
+
+      <section class="certifications-section">
+        <h2>certifications</h2>
+
+        <!-- ═══ CERTIFICATIONS: add or remove cert rows here ═══ -->
+        <!-- HOW TO ADD A CERTIFICATION:
+             <div class="cert-row">
+               <div class="cert-icon">🏆</div>
+               <div>
+                 <p class="cert-name">Certification Name</p>
+                 <p class="cert-issuer">Issuing Organization</p>
+               </div>
+             </div>
+        -->
+        <div class="cert-row">
+          <div class="cert-icon">☁️</div>
+          <div>
+            <p class="cert-name">AWS Certified Cloud Practitioner</p>
+            <p class="cert-issuer">Amazon Web Services</p>
+          </div>
+        </div>
+        <div class="cert-row">
+          <div class="cert-icon">🍃</div>
+          <div>
+            <p class="cert-name">MongoDB Associate Developer</p>
+            <p class="cert-issuer">MongoDB · Node.js Track</p>
+          </div>
+        </div>
+        <div class="cert-row">
+          <div class="cert-icon">🌐</div>
+          <div>
+            <p class="cert-name">Cambridge Linguaskill</p>
+            <p class="cert-issuer">Cambridge Assessment English</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="achievements-section">
+        <h2>achievements</h2>
+
+        <!-- ═══ ACHIEVEMENTS: add or remove achievement rows here ═══ -->
+        <!-- HOW TO ADD AN ACHIEVEMENT:
+             <div class="achieve-row">
+               <span class="achieve-dot"></span>
+               <p class="achieve-text">
+                 <strong>Title</strong> — Description here.
+               </p>
+             </div>
+        -->
+        <div class="achieve-row">
+          <span class="achieve-dot"></span>
+          <p class="achieve-text">
+            <strong>Technical Lead, Websico Club</strong> - Led AI and web development initiatives, mentored team members, conducted workshops on chatbot development and automation.
+          </p>
+        </div>
+        <div class="achieve-row">
+          <span class="achieve-dot"></span>
+          <p class="achieve-text">
+            <strong>GDG Hyderabad Agentathon 2025</strong> - Contributed to an AI-based solution in a world record-setting hackathon with 2300+ participants.
+          </p>
+        </div>
+        <div class="achieve-row">
+          <span class="achieve-dot"></span>
+          <p class="achieve-text">
+            <strong>Smart India Hackathon - Internal Round</strong> - Designed a web platform enabling farmers to connect directly with vendors, improving pricing transparency.
+          </p>
+        </div>
+      </section>
+
+      <footer>
+        <p>Maramreddy Sasank Reddy</p>
+        <a href="mailto:sasankdev29@gmail.com">sasankdev29@gmail.com</a>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
